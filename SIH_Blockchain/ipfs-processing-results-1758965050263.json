@@ -1,0 +1,12 @@
+[
+  {
+    "success": false,
+    "cid": "QmS6PYu3n93cLsbrRKrAm51mRMaKnkZ9KqjZLe3TPJrhzR",
+    "farmersProcessed": 2,
+    "errors": [],
+    "blockchainResult": {
+      "success": false,
+      "error": "could not decode result data (value=\"0x\", info={ \"method\": \"balanceOf\", \"signature\": \"balanceOf(address)\" }, code=BAD_DATA, version=6.15.0)"
+    }
+  }
+]

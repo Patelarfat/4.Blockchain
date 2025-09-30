@@ -1,0 +1,15 @@
+{
+  "farmer_id": "F001",
+  "name": "Om pise",
+  "location": "City: Solapur, District: North Solapur, State: Maharashtra",
+  "carbon_credits": 15,
+  "tree_count": 45,
+  "wallet_address": "0x1234567890ABCDEF1234567890ABCDEF12345678",
+  "photos": [
+    "ipfs://QmPhoto1RajeshPlantation1234567890ABCDEF",
+    "ipfs://QmPhoto2RajeshFarmland1234567890ABCDEF"
+  ],
+  "timestamp": "2024-09-23"
+}
+
+

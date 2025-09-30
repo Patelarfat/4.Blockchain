@@ -1,0 +1,110 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\arfat\\Downloads\\SIH_Copy1\\SIH_Copy\\contracts\\CarbonToken.sol": {
+      "lastModificationDate": 1758956720793,
+      "contentHash": "8a7b058f6324627d9f9b88e8897e5857",
+      "sourceName": "contracts/CarbonToken.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "CarbonToken"
+      ]
+    },
+    "C:\\Users\\arfat\\Downloads\\SIH_Copy1\\SIH_Copy\\contracts\\CarbonTokenWithIPFS.sol": {
+      "lastModificationDate": 1758958668029,
+      "contentHash": "a94c358c1eb7d81cc84cf0a88dee7e94",
+      "sourceName": "contracts/CarbonTokenWithIPFS.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "CarbonTokenWithIPFS"
+      ]
+    },
+    "C:\\Users\\arfat\\Downloads\\SIH_Copy1\\SIH_Copy\\contracts\\MyContract.sol": {
+      "lastModificationDate": 1758956720802,
+      "contentHash": "438a3ee9b551f19b3d124cc0d83211bf",
+      "sourceName": "contracts/MyContract.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "MyContract"
+      ]
+    }
+  }
+}

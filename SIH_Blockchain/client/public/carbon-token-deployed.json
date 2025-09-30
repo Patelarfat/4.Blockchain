@@ -1,0 +1,11 @@
+{
+  "address": "0x78c416A41573DB76B33e468FDdD091DDF06d4438",
+  "network": "polygonAmoy",
+  "chainId": 80002,
+  "deployedAt": "2025-09-27T08:04:22.677Z",
+  "type": "ERC20",
+  "name": "Carbon Credit Token",
+  "symbol": "CCT",
+  "decimals": 18,
+  "totalSupply": "1000000000000000000000000"
+}

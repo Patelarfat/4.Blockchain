@@ -1,0 +1,93 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "MyContract",
+  "sourceName": "contracts/MyContract.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "number",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "sender",
+          "type": "address"
+        }
+      ],
+      "name": "NumberRetrieved",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "number",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "sender",
+          "type": "address"
+        }
+      ],
+      "name": "NumberStored",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "getStoredNumber",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "retrieve",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "num",
+          "type": "uint256"
+        }
+      ],
+      "name": "store",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x608060405234801561001057600080fd5b506000805560e8806100236000396000f3fe6080604052348015600f57600080fd5b5060043610603c5760003560e01c80632e64cec11460415780636057361d146056578063fc412ba1146041575b600080fd5b60005460405190815260200160405180910390f35b60656061366004609a565b6067565b005b6000818155604051339183917fe03d08cd83db2e1ac09b0e0be3dc8c3375496dc6daa3575c3b5878374e8621df9190a350565b60006020828403121560ab57600080fd5b503591905056fea2646970667358221220dad44c15784f2edb8f147e887e0bcb0b8e59aa120e008e609e319ea7111aff6864736f6c63430008130033",
+  "deployedBytecode": "0x6080604052348015600f57600080fd5b5060043610603c5760003560e01c80632e64cec11460415780636057361d146056578063fc412ba1146041575b600080fd5b60005460405190815260200160405180910390f35b60656061366004609a565b6067565b005b6000818155604051339183917fe03d08cd83db2e1ac09b0e0be3dc8c3375496dc6daa3575c3b5878374e8621df9190a350565b60006020828403121560ab57600080fd5b503591905056fea2646970667358221220dad44c15784f2edb8f147e887e0bcb0b8e59aa120e008e609e319ea7111aff6864736f6c63430008130033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}
